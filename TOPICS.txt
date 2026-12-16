@@ -1,0 +1,15 @@
+nioh-3
+nioh-3-windows
+nioh-3-offline
+nioh-3-tool
+nioh-3-save-editor
+nioh-3-config-editor
+nioh-3-profile-manager
+nioh-3-mod-manager
+nioh-3-mod-manager-windows
+nioh-3-loose-file-loader
+nioh-3-mod-migration
+nioh-3-backup-original-files
+nioh-3-saved-profiles
+nioh-3-quick-restore
+nioh-3-comparison-view
